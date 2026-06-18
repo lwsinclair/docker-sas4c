@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-06-18T15:35:00Z",
+  "_captured_run_id": "r_019edb5a40037643bb5b36202e07ecf4",
+  "status": "ok",
+  "exit_code": 1,
+  "log_contains": [
+    "NOTE: Read 62 rows from DATALINES.",
+    "NOTE: Wrote grades (62 rows, 27 columns).",
+    "NOTE: PROC PLOT produced 1 plot(s) from 62 observations.",
+    "NOTE: PROC REG: processed 1 job(s) in batch"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

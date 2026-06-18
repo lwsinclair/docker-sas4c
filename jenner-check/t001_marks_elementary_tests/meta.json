@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_marks_elementary_tests",
+  "source_file": "test/marks.sas",
+  "source_blob_sha": "f57e50c6953de2c235baa7ed09162fe3f2aa5879",
+  "source_commit": "e5c838c5f1c56c4b93c9936c26a7df375c70c57a",
+  "tier": "real_data",
+  "notes": "The repo's own STA3000 grades program (proc format + DATA step with INFILE/INPUT, computed quiz/computer averages, weighted final mark and letter-grade logic, then PROC FREQ, MEANS, TTEST, GLM one-way ANOVA, FREQ chi-square, CORR, PLOT, and two PROC REG models incl. a TEST statement). The only edit is mechanical: the external 'infile statclass1.dat' was replaced by inline DATALINES carrying the repo's own test/report.dat (62 rows, 21 fields matching the INPUT layout) so the script is self-contained and reproducible via the runner. All proc statements, options, and output semantics are the author's, unchanged."
+}

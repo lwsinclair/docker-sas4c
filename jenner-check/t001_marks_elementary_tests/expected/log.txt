@@ -1,0 +1,85 @@
+Jenner 0.1.0 (Unlicensed - limited to 100 observations)
+Get a license at https://jenneranalytics.com/license
+
+NOTE: Option OBS changed to 100.
+NOTE: Option LINESIZE changed to 79.
+NOTE: Option FORMDLIM changed to _.
+NOTE: Option TITLE changed to Grades from STA3000 at Roosevelt University:  Fall, 1957.
+NOTE: Option TITLE2 changed to Illustrate Elementary Tests.
+NOTE: PROC FORMAT library=WORK
+
+NOTE: FORMAT sexfmt defined (2 ranges).
+NOTE: FORMAT ethfmt defined (3 ranges).
+NOTE: DATA grades
+
+NOTE: Processing inline DATALINES (62 lines)
+
+NOTE: Read 62 rows from DATALINES.
+NOTE: Wrote grades (62 rows, 27 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC FREQ
+NOTE: ODS plot written: freq_sex.spec.json
+NOTE: ODS plot written: freq_ethnic.spec.json
+NOTE: ODS plot written: freq_grade.spec.json
+NOTE: PROC FREQ statement used.
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.
+NOTE: PROC TTEST data=
+
+NOTE: ODS plot written: ttest_summary.spec.json
+NOTE: PROC TTEST ODS Graphics generated.
+NOTE: PROC TTEST statement used.
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.
+NOTE: PROC GLM data=
+
+NOTE: Warning message:
+NOTE: In readLines(file("stdin")) : incomplete final line found on 'stdin'
+NOTE: ODS plot written: glm_residuals_vs_predicted.spec.json
+NOTE: ODS plot written: glm_residual_histogram_panel.spec.json
+NOTE: ODS plot written: glm_residuals_vs_obs_order.spec.json
+NOTE: ODS plot written: glm_qq_plot.spec.json
+NOTE: PROC GLM ODS Graphics generated.
+NOTE: PROC GLM statement used.
+NOTE: PROC FREQ
+WARNING: 33% of the cells have expected counts less than 5. Chi-Square may not be a valid test.
+WARNING: 58% of the cells have expected counts less than 5. Chi-Square may not be a valid test.
+WARNING: 78% of the cells have expected counts less than 5. Chi-Square may not be a valid test.
+NOTE: ODS plot written: freq_mosaic_sex_ethnic.spec.json
+NOTE: ODS plot written: freq_mosaic_sex_grade.spec.json
+NOTE: ODS plot written: freq_mosaic_ethnic_grade.spec.json
+NOTE: PROC FREQ statement used.
+NOTE: PROC FREQ
+WARNING: 33% of the cells have expected counts less than 5. Chi-Square may not be a valid test.
+NOTE: ODS plot written: freq_mosaic_sex_ethnic.spec.json
+NOTE: ODS plot written: freq_mosaic_grade_sex.spec.json
+NOTE: ODS plot written: freq_mosaic_sex_ethnic.spec.json
+NOTE: PROC FREQ statement used.
+NOTE: PROC CORR data=
+
+NOTE: ODS plot written: corr_heatmap.spec.json
+NOTE: PROC CORR ODS Graphics generated.
+NOTE: PROC PLOT data=
+
+NOTE: PROC PLOT produced 1 plot(s) from 62 observations.
+NOTE: PROC REG data=
+
+NOTE: PROC REG: processed 1 job(s) in batch
+NOTE: ODS plot written: reg_residuals_vs_predicted.spec.json
+NOTE: ODS plot written: reg_residual_histogram_panel.spec.json
+NOTE: ODS plot written: reg_residuals_vs_obs_order.spec.json
+NOTE: ODS plot written: reg_qq_plot.spec.json
+NOTE: ODS plot written: reg_cooksd.spec.json
+NOTE: ODS plot written: reg_fitplot.spec.json
+NOTE: PROC REG ODS Graphics generated.
+NOTE: PROC REG data=
+
+NOTE: PROC REG: processed 1 job(s) in batch
+NOTE: ODS plot written: reg_residuals_vs_predicted.spec.json
+NOTE: ODS plot written: reg_residual_histogram_panel.spec.json
+NOTE: ODS plot written: reg_residuals_vs_obs_order.spec.json
+NOTE: ODS plot written: reg_qq_plot.spec.json
+NOTE: ODS plot written: reg_cooksd.spec.json
+NOTE: PROC REG ODS Graphics generated.

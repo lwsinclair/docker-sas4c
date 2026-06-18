@@ -1,0 +1,476 @@
+           Grades from STA3000 at Roosevelt University:  Fall, 1957            
+                          Illustrate Elementary Tests                          
+
+                              The FREQ Procedure
+
+                                    Cumulative    Cumulative
+sex       Frequency    Percent     Frequency      Percent
+---------------------------------------------------------------
+Male             39     62.90           39        62.90
+Female           23     37.10           62       100.00
+
+                                                                   Cumulative    Cumulative
+Apparent ethnic background (ancestry)    Frequency    Percent     Frequency      Percent
+----------------------------------------------------------------------------------------------
+Chinese                                         41     66.13           41        66.13
+European                                        15     24.19           56        90.32
+Other                                            6      9.68           62       100.00
+
+                                        Cumulative    Cumulative
+grade         Frequency    Percent     Frequency      Percent
+-------------------------------------------------------------------
+A                     3      4.84            3         4.84
+B                     6      9.68            9        14.52
+C                    18     29.03           27        43.55
+D                    21     33.87           48        77.42
+F                    10     16.13           58        93.55
+Incomplete            4      6.45           62       100.00
+           Grades from STA3000 at Roosevelt University:  Fall, 1957            
+                          Illustrate Elementary Tests                          
+                    Means and SDs of quantitative variables                    
+
+                              The MEANS Procedure
+
+ Variable                       N        Mean     Std Dev
+ --------------------------------------------------------
+ __POSRANGE__:QUIZ1:MARK        .           .           .
+ --------------------------------------------------------
+
+           Grades from STA3000 at Roosevelt University:  Fall, 1957            
+                          Illustrate Elementary Tests                          
+                    Means and SDs of quantitative variables                    
+
+               The TTEST Procedure                
+              Variable:  Final Mark               
+
+sex                N      Mean   Std Dev   Std Err
+----------  --------  --------  --------  --------
+1                 22   68.3412   12.8431    2.7382
+0                 36   68.5696    8.7653    1.4609
+Diff (1-2)             -0.2284                    
+
+sex         Lower CL Mean      Mean  Upper CL Mean  Lower CL Std Dev   Std Dev  Upper CL Std Dev
+----------  -------------  --------  -------------  ----------------  --------  ----------------
+1                 62.6469   68.3412        74.0356            9.8809   12.8431           18.3536
+0                 65.6039   68.5696        71.5354            7.1093    8.7653           11.4337
+Diff (1-2)        -5.9108   -0.2284         5.4540            8.8495   10.4820           12.8588
+
+Method         Variances        DF   t Value  Pr > |t|
+-------------  ---------  --------  --------  --------
+Pooled         Equal            56     -0.08    0.9361
+Satterthwaite  Unequal        33.1     -0.07    0.9418
+
+   Equality of Variances    
+
+Method     F Value    Pr > F
+--------  --------  --------
+Folded F      2.15    0.0443
+
+           Grades from STA3000 at Roosevelt University:  Fall, 1957            
+                          Illustrate Elementary Tests                          
+                        Matched t-test: Quiz 1 versus 8                        
+
+                              The MEANS Procedure
+
+ Variable  Label                      N           Mean        Std Dev        t Value
+ -----------------------------------------------------------------------------------
+ quiz1                               62      9.0967742      2.2739413     31.4995252
+ quiz8                               62      6.3064516      2.3787909     20.8749114
+ diff      Quiz 8 minus Quiz 1       62     -2.7903226      3.1578011     -6.9576965
+ -----------------------------------------------------------------------------------
+
+           Grades from STA3000 at Roosevelt University:  Fall, 1957            
+                          Illustrate Elementary Tests                          
+                        Matched t-test: Quiz 1 versus 8                        
+
+                         The GLM Procedure                         
+                Dependent Variable: mark Final Mark                
+
+Source          DF  Sum of Squares  Mean Square   F Value    Pr > F
+--------  --------  --------------  -----------  --------  --------
+ethnic           2      1238.96013    619.48007      6.93    0.0021
+Error           55      4914.64995     89.35727                    
+
+Root MSE           9.45290    R-Square            0.2013
+Adj R-Sq            0.1723
+
+Means for Effect: Apparent ethnic background (ancestry)
+
+Level         Mean   Std Dev         N
+--------  --------  --------  --------
+1         65.26882   7.92622        41
+2         76.01429  11.23516        15
+3         69.47560  13.30978         6
+
+Means for Effect: Apparent ethnic background (ancestry)
+
+Level         Mean   Std Dev         N
+--------  --------  --------  --------
+1         65.26882   7.92622        41
+2         76.01429  11.23516        15
+3         69.47560  13.30978         6
+
+           Grades from STA3000 at Roosevelt University:  Fall, 1957            
+                          Illustrate Elementary Tests                          
+                        Matched t-test: Quiz 1 versus 8                        
+
+                              The FREQ Procedure
+
+Table of sex by Apparent ethnic background (ancestry)
+
+sex    |   Chinese |  European |     Other |      Total
+-------+-----------+-----------+-----------+-----------
+Male   |        27 |         7 |         5 |         39
+       |     43.55 |     11.29 |      8.06 |      62.90
+       |     69.23 |     17.95 |     12.82 |     100.00
+       |     65.85 |     46.67 |     83.33 |      62.90
+-------+-----------+-----------+-----------+-----------
+Female |        14 |         8 |         1 |         23
+       |     22.58 |     12.90 |      1.61 |      37.10
+       |     60.87 |     34.78 |      4.35 |     100.00
+       |     34.15 |     53.33 |     16.67 |      37.10
+-------+-----------+-----------+-----------+-----------
+Total  |        41 |        15 |         6 |         62
+
+Statistics for Table of sex by Apparent ethnic background (ancestry)
+
+Statistic                                DF  Value         Prob
+--------------------------------------------------------------
+Chi-Square                                2 2.9208       0.2321
+Likelihood Ratio Chi-Square               2 2.9956       0.2236
+
+Cramer's V                           0.2170
+Contingency Coefficient              0.2121
+
+
+Table of sex by grade
+
+sex    |         A |         B |         C |         D |         F |Incomplete |      Total
+-------+-----------+-----------+-----------+-----------+-----------+-----------+-----------
+Male   |         1 |         3 |        13 |        14 |         5 |         3 |         39
+       |      1.61 |      4.84 |     20.97 |     22.58 |      8.06 |      4.84 |      62.90
+       |      2.56 |      7.69 |     33.33 |     35.90 |     12.82 |      7.69 |     100.00
+       |     33.33 |     50.00 |     72.22 |     66.67 |     50.00 |     75.00 |      62.90
+-------+-----------+-----------+-----------+-----------+-----------+-----------+-----------
+Female |         2 |         3 |         5 |         7 |         5 |         1 |         23
+       |      3.23 |      4.84 |      8.06 |     11.29 |      8.06 |      1.61 |      37.10
+       |      8.70 |     13.04 |     21.74 |     30.43 |     21.74 |      4.35 |     100.00
+       |     66.67 |     50.00 |     27.78 |     33.33 |     50.00 |     25.00 |      37.10
+-------+-----------+-----------+-----------+-----------+-----------+-----------+-----------
+Total  |         3 |         6 |        18 |        21 |        10 |         4 |         62
+
+Statistics for Table of sex by grade
+
+Statistic                                DF  Value         Prob
+--------------------------------------------------------------
+Chi-Square                                5 3.3139       0.6517
+Likelihood Ratio Chi-Square               5 3.2717       0.6582
+
+Cramer's V                           0.2312
+Contingency Coefficient              0.2253
+
+
+Table of Apparent ethnic background (ancestry) by grade
+
+Apparent ethnic background (ancestry) |         A |         B |         C |         D |         F |Incomplete |      Total
+--------------------------------------+-----------+-----------+-----------+-----------+-----------+-----------+-----------
+Chinese                               |         0 |         2 |        11 |        17 |         7 |         4 |         41
+                                      |      0.00 |      3.23 |     17.74 |     27.42 |     11.29 |      6.45 |      66.13
+                                      |      0.00 |      4.88 |     26.83 |     41.46 |     17.07 |      9.76 |     100.00
+                                      |      0.00 |     33.33 |     61.11 |     80.95 |     70.00 |    100.00 |      66.13
+--------------------------------------+-----------+-----------+-----------+-----------+-----------+-----------+-----------
+European                              |         2 |         4 |         5 |         3 |         1 |         0 |         15
+                                      |      3.23 |      6.45 |      8.06 |      4.84 |      1.61 |      0.00 |      24.19
+                                      |     13.33 |     26.67 |     33.33 |     20.00 |      6.67 |      0.00 |     100.00
+                                      |     66.67 |     66.67 |     27.78 |     14.29 |     10.00 |      0.00 |      24.19
+--------------------------------------+-----------+-----------+-----------+-----------+-----------+-----------+-----------
+Other                                 |         1 |         0 |         2 |         1 |         2 |         0 |          6
+                                      |      1.61 |      0.00 |      3.23 |      1.61 |      3.23 |      0.00 |       9.68
+                                      |     16.67 |      0.00 |     33.33 |     16.67 |     33.33 |      0.00 |     100.00
+                                      |     33.33 |      0.00 |     11.11 |      4.76 |     20.00 |      0.00 |       9.68
+--------------------------------------+-----------+-----------+-----------+-----------+-----------+-----------+-----------
+Total                                 |         3 |         6 |        18 |        21 |        10 |         4 |         62
+
+Statistics for Table of Apparent ethnic background (ancestry) by grade
+
+Statistic                                DF  Value         Prob
+--------------------------------------------------------------
+Chi-Square                               10 18.2676       0.0506
+Likelihood Ratio Chi-Square              10 19.6338       0.0329
+
+Cramer's V                           0.3838
+Contingency Coefficient              0.4771
+
+           Grades from STA3000 at Roosevelt University:  Fall, 1957            
+                          Illustrate Elementary Tests                          
+                        Matched t-test: Quiz 1 versus 8                        
+
+                              The FREQ Procedure
+
+Table of sex by Apparent ethnic background (ancestry)
+
+sex    |   Chinese |  European |     Other |      Total
+-------+-----------+-----------+-----------+-----------
+Male   |        27 |         7 |         5 |         39
+       |     25.79 |      9.44 |      3.77 |           
+-------+-----------+-----------+-----------+-----------
+Female |        14 |         8 |         1 |         23
+       |     15.21 |      5.56 |      2.23 |           
+-------+-----------+-----------+-----------+-----------
+Total  |        41 |        15 |         6 |         62
+
+Statistics for Table of sex by Apparent ethnic background (ancestry)
+
+Statistic                                DF  Value         Prob
+--------------------------------------------------------------
+Chi-Square                                2 2.9208       0.2321
+Likelihood Ratio Chi-Square               2 2.9956       0.2236
+
+Cramer's V                           0.2170
+Contingency Coefficient              0.2121
+
+
+Controlling for grade=A
+
+Table of sex by Apparent ethnic background (ancestry)
+
+sex |         1 |         2 |         3 |      Total
+----+-----------+-----------+-----------+-----------
+0   |         0 |         0 |         1 |          1
+----+-----------+-----------+-----------+-----------
+1   |         0 |         2 |         0 |          2
+----+-----------+-----------+-----------+-----------
+Total |         0 |         2 |         1 |          3
+
+Statistics for Table of sex by Apparent ethnic background (ancestry)
+
+Statistic                                  DF        Value         Prob
+----------------------------------------------------------------------
+Chi-Square                                  2       3.0000       0.2231
+Likelihood Ratio Chi-Square                 2       3.8191       0.1481
+
+
+Controlling for grade=B
+
+Table of sex by Apparent ethnic background (ancestry)
+
+sex |         1 |         2 |         3 |      Total
+----+-----------+-----------+-----------+-----------
+0   |         2 |         1 |         0 |          3
+----+-----------+-----------+-----------+-----------
+1   |         0 |         3 |         0 |          3
+----+-----------+-----------+-----------+-----------
+Total |         2 |         4 |         0 |          6
+
+Statistics for Table of sex by Apparent ethnic background (ancestry)
+
+Statistic                                  DF        Value         Prob
+----------------------------------------------------------------------
+Chi-Square                                  2       3.0000       0.2231
+Likelihood Ratio Chi-Square                 2       3.8191       0.1481
+
+
+Controlling for grade=C
+
+Table of sex by Apparent ethnic background (ancestry)
+
+sex |         1 |         2 |         3 |      Total
+----+-----------+-----------+-----------+-----------
+0   |         7 |         4 |         2 |         13
+----+-----------+-----------+-----------+-----------
+1   |         4 |         1 |         0 |          5
+----+-----------+-----------+-----------+-----------
+Total |        11 |         5 |         2 |         18
+
+Statistics for Table of sex by Apparent ethnic background (ancestry)
+
+Statistic                                  DF        Value         Prob
+----------------------------------------------------------------------
+Chi-Square                                  2       1.3242       0.5158
+Likelihood Ratio Chi-Square                 2       1.8457       0.3974
+
+
+Controlling for grade=D
+
+Table of sex by Apparent ethnic background (ancestry)
+
+sex |         1 |         2 |         3 |      Total
+----+-----------+-----------+-----------+-----------
+0   |        11 |         2 |         1 |         14
+----+-----------+-----------+-----------+-----------
+1   |         6 |         1 |         0 |          7
+----+-----------+-----------+-----------+-----------
+Total |        17 |         3 |         1 |         21
+
+Statistics for Table of sex by Apparent ethnic background (ancestry)
+
+Statistic                                  DF        Value         Prob
+----------------------------------------------------------------------
+Chi-Square                                  2       0.5294       0.7674
+Likelihood Ratio Chi-Square                 2       0.8401       0.6570
+
+
+Controlling for grade=F
+
+Table of sex by Apparent ethnic background (ancestry)
+
+sex |         1 |         2 |         3 |      Total
+----+-----------+-----------+-----------+-----------
+0   |         4 |         0 |         1 |          5
+----+-----------+-----------+-----------+-----------
+1   |         3 |         1 |         1 |          5
+----+-----------+-----------+-----------+-----------
+Total |         7 |         1 |         2 |         10
+
+Statistics for Table of sex by Apparent ethnic background (ancestry)
+
+Statistic                                  DF        Value         Prob
+----------------------------------------------------------------------
+Chi-Square                                  2       1.1429       0.5647
+Likelihood Ratio Chi-Square                 2       1.5296       0.4654
+
+
+Controlling for grade=Incomplete
+
+Table of sex by Apparent ethnic background (ancestry)
+
+sex |         1 |         2 |         3 |      Total
+----+-----------+-----------+-----------+-----------
+0   |         3 |         0 |         0 |          3
+----+-----------+-----------+-----------+-----------
+1   |         1 |         0 |         0 |          1
+----+-----------+-----------+-----------+-----------
+Total |         4 |         0 |         0 |          4
+
+Statistics for Table of sex by Apparent ethnic background (ancestry)
+
+Statistic                                  DF        Value         Prob
+----------------------------------------------------------------------
+Chi-Square                                  2       0.0000       1.0000
+Likelihood Ratio Chi-Square                 2       0.0000       1.0000
+
+           Grades from STA3000 at Roosevelt University:  Fall, 1957            
+                          Illustrate Elementary Tests                          
+                        Matched t-test: Quiz 1 versus 8                        
+
+                    The CORR Procedure
+          4 Variables:    final   midterm   Quiz Average (drop lowest)   Computer Average (drop lowest)
+                    Simple Statistics
+Variable         N      Mean   Std Dev       Sum   Minimum   Maximum
+--------  --------  --------  --------  --------  --------  --------
+final                                 58  50.31034  17.24967  2918.00000  15.00000   89.00000
+midterm                               62  70.19355  13.62356  4352.00000  44.00000  103.00000
+Quiz Average (drop lowest)            62   7.67512   1.12669   475.85714   4.57143    9.71429
+Computer Average (drop lowest)        62   8.83468   1.12050   547.75000   5.00000   10.00000
+   Pearson Correlation Coefficients, N = 58
+          Prob > |r| under H0: Rho=0
+               final   midterm   quizave   compave
+--------  --------  --------  --------  --------
+final      1.00000   0.47963   0.41871   0.06060
+              .       0.0001    0.0011    0.6513
+midterm    0.47963   1.00000   0.59294   0.41277
+            0.0001      .       <.0001    0.0009
+quizave    0.41871   0.59294   1.00000   0.52649
+            0.0011    <.0001      .       <.0001
+compave    0.06060   0.41277   0.52649   1.00000
+            0.6513    0.0009    <.0001      .
+           Grades from STA3000 at Roosevelt University:  Fall, 1957            
+                          Illustrate Elementary Tests                          
+                        Matched t-test: Quiz 1 versus 8                        
+
+                           Plot of FINAL*MIDTERM                           
+
+100 +                                                                      
+    |                                                                      
+    |                                                      1               
+    |                          1                                           
+ 80 +                      1                    1   1                      
+    |                                                                      
+    |                    1      1             1    1                       
+    |                1                  1           1                      
+ 60 +                  1 1           1             1                       
+    |   1                   1   1        11                                
+    |     1        11          2     2 11    1                             
+    |                            3            1                            
+    |            11        1     3                                         
+ 40 +      1  1   1   1       1 1     1                                    
+    |                                                                      
+    |                      1     1 1 1                                     
+    |              12                1                                     
+ 20 +               1                                                      
+    |             1                                                        
+    |                                                                      
+    |                                                                      
+  0 +                                                                      
+    ++----------------+-----------------+----------------+----------------+
+     40               60                80               100              12
+                                      midterm
+
+
+           Grades from STA3000 at Roosevelt University:  Fall, 1957            
+                          Illustrate Elementary Tests                          
+                        Matched t-test: Quiz 1 versus 8                        
+
+                               The REG Procedure                               
+                                 Model: MODEL1                                 
+                           Dependent Variable: final                           
+
+Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+---------------  --------  --------------  -----------  --------  --------
+Model                   1      3901.64751   3901.64751     16.73    0.0001
+Error                  56     13058.76629    233.19226                    
+Corrected Total        57     16960.41379                                 
+
+Root MSE          15.27063    R-Square            0.2300
+Dependent Mean      50.31034    Adj R-Sq            0.2163
+Coeff Var         30.35287
+
+                       Parameter Estimates                       
+
+Variable         DF  Estimate  Standard Error   t Value  Pr > |t|
+---------  --------  --------  --------------  --------  --------
+Intercept         1   6.88931        10.80304      0.64    0.5263
+midterm           1   0.61605         0.15061      4.09    0.0001
+
+           Grades from STA3000 at Roosevelt University:  Fall, 1957            
+                          Illustrate Elementary Tests                          
+                        Matched t-test: Quiz 1 versus 8                        
+
+                               The REG Procedure                               
+                                 Model: MODEL1                                 
+                           Dependent Variable: final                           
+
+Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+---------------  --------  --------------  -----------  --------  --------
+Model                   3      4995.04770   1665.01590      7.51    0.0003
+Error                  54     11965.36609    221.58085                    
+Corrected Total        57     16960.41379                                 
+
+Root MSE          14.88559    R-Square            0.2945
+Dependent Mean      50.31034    Adj R-Sq            0.2553
+Coeff Var         29.58754
+
+                                       Parameter Estimates                                       
+
+Variable   Label                                 DF  Estimate  Standard Error   t Value  Pr > |t|
+---------  ------------------------------  --------  --------  --------------  --------  --------
+Intercept  Intercept                              1   9.01839        19.02591      0.47    0.6374
+midterm                                           1   0.50057         0.18178      2.75    0.0080
+quizave    Quiz Average (drop lowest)             1   4.80199         2.46469      1.95    0.0566
+compave    Computer Average (drop lowest)         1  -3.53028         2.17562     -1.62    0.1105
+
+                         Type I SS Parameter Estimates                         
+
+Variable         DF  Estimate  Standard Error   t Value  Pr > |t|     Type I SS
+---------  --------  --------  --------------  --------  --------  ------------
+Intercept         1   9.01839        19.02591      0.47    0.6374  146805.58621
+midterm           1   0.50057         0.18178      2.75    0.0080    3901.64751
+quizave           1   4.80199         2.46469      1.95    0.0566     509.97483
+compave           1  -3.53028         2.17562     -1.62    0.1105     583.42537
+
+     Test 1: F Value = 2.4673, Num DF = 2, Den DF = 54      
+
+Source                   DF  Mean Square   F Value    Pr > F
+-----------------  --------  -----------  --------  --------
+Linear Hypothesis         2    546.70010      2.47    0.0943
+
